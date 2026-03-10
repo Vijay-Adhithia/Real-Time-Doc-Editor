@@ -1,0 +1,23 @@
+.button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    font-size: 18px;
+    color: white;
+    border: 2px solid white;
+    background-color: rgb(234, 39, 39);
+    border-radius: 50px;
+    cursor: pointer;
+}
+.div{
+    padding: 5px;
+}
+.img{
+    width: 20px;
+}
+.button:hover{
+    background-color: red;
+    color: rgb(255, 255, 255);
+    border: 2px solid rgba(255, 255, 255, 0);
+}
