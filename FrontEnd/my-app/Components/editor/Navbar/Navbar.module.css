@@ -1,0 +1,124 @@
+.nav {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e3;
+}
+
+/* ── Left ── */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1a1a18;
+  text-decoration: none;
+}
+
+.logo:hover {
+  color: #2563eb;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+.separator {
+  color: #e5e5e3;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.docId {
+  font-size: 13px;
+  color: #8c8c89;
+  font-family: var(--font-geist-mono);
+}
+
+/* ── Center ── */
+.center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.saveStatus {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.saved {
+  color: #16a34a;
+  background: #f0fdf4;
+}
+
+.saving {
+  color: #d97706;
+  background: #fffbeb;
+}
+
+/* ── Right ── */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.wordCount {
+  font-size: 12px;
+  color: #8c8c89;
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  margin-left: -6px;
+  cursor: default;
+}
+
+.avatars .avatar:first-child {
+  margin-left: 0;
+}
+
+.avatarBlue  { background: #6366f1; }
+.avatarGreen { background: #10b981; }
+
+.shareBtn {
+  padding: 6px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.shareBtn:hover {
+  background: #1d4ed8;
+}

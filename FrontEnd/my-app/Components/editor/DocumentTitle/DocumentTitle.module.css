@@ -1,0 +1,24 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 28px 0 0;
+}
+
+.input {
+  width: 100%;
+  max-width: 720px;
+  padding: 0 40px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a18;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-family: Georgia, serif;
+}
+
+.input::placeholder {
+  color: #d1d1cf;
+}

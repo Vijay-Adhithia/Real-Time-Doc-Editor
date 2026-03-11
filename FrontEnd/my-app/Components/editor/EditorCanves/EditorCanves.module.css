@@ -1,0 +1,31 @@
+.wrapper {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 0 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.page {
+  width: 100%;
+  max-width: 720px;
+  padding: 0 40px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 70vh;
+  background: transparent;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #1a1a18;
+  margin-top: 12px;
+  font-family: Georgia, serif;
+}
+
+.textarea::placeholder {
+  color: #c9c9c7;
+}
